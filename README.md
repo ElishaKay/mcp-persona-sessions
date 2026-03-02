@@ -193,3 +193,6 @@ GPL-3.0 License - see LICENSE file for details.
 ## Acknowledgments
 
 Built using the [Model Context Protocol](https://modelcontextprotocol.io/) framework for AI assistant extensibility.
+
+## Changelog
+See [CHANGELOG.md](CHANGELOG.md).
