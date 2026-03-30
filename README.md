@@ -8,6 +8,10 @@ Transform your AI interactions with realistic persona-driven sessions. Originall
 
 Whether you're preparing for a crucial presentation, seeking structured self-reflection, or wanting to practice difficult conversations in a safe environment, this server provides the framework for meaningful, guided dialogue.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/mattjoyce-mcp-persona-sessions).
+
 ## Key Features
 
 - 🎭 **Persona-Driven Sessions**: Load detailed persona profiles that completely transform AI behavior and expertise
